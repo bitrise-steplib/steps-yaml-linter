@@ -41,4 +41,3 @@ For pull requests, work on your changes in a forked repository and use the Bitri
 Learn more about developing steps:
 
 - [Create your own step](https://docs.bitrise.io/en/bitrise-ci/workflows-and-pipelines/developing-your-own-bitrise-step/developing-a-new-step.html)
-# steps-yaml-linter

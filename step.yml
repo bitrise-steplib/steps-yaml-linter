@@ -1,0 +1,17 @@
+title: Run YAML lint or format
+summary: Run YAML lint or format
+website: https://github.com/bitrise-steplib/steps-yaml-linter
+source_code_url: https://github.com/bitrise-steplib/steps-yaml-linter
+support_url: https://github.com/bitrise-steplib/steps-yaml-linter/issues
+inputs:
+- mode: lint
+  opts:
+    title: Run mode
+    summary: Run mode
+    value_options:
+    - lint
+    - format
+- workdir: "$BITRISE_SOURCE_DIR"
+  opts:
+    title: Working directory
+    summary: Working directory
